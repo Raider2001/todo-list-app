@@ -1,6 +1,7 @@
 # 📝 Todo List App - Learning Guide
 
 ## 🎯 Project Overview
+
 This is a modern, interactive Todo List application built with **HTML5**, **CSS3**, and **JavaScript ES6+**. It demonstrates professional web development practices and object-oriented programming concepts.
 
 ## 🏗️ Code Architecture Explanation
@@ -8,41 +9,48 @@ This is a modern, interactive Todo List application built with **HTML5**, **CSS3
 ### Understanding Classes vs Functions vs Objects
 
 **CLASSES** are like blueprints or templates:
+
 ```javascript
 class TodoApp {
-    // This is a CLASS - a blueprint for creating todo app objects
+  // This is a CLASS - a blueprint for creating todo app objects
 }
 ```
 
 **OBJECTS** are instances created from classes:
+
 ```javascript
 const todoApp = new TodoApp(); // This creates an OBJECT from the class
 ```
 
 **METHODS** are functions that belong to a class:
+
 ```javascript
 class TodoApp {
-    addTodo() {        // This is a METHOD (function inside a class)
-        // code here
-    }
-    
-    deleteTodo() {     // Another METHOD
-        // code here  
-    }
+  addTodo() {
+    // This is a METHOD (function inside a class)
+    // code here
+  }
+
+  deleteTodo() {
+    // Another METHOD
+    // code here
+  }
 }
 ```
 
 **PROPERTIES** are variables that belong to an object:
+
 ```javascript
 class TodoApp {
-    constructor() {
-        this.todos = [];      // This is a PROPERTY
-        this.currentFilter = 'all';  // Another PROPERTY
-    }
+  constructor() {
+    this.todos = []; // This is a PROPERTY
+    this.currentFilter = "all"; // Another PROPERTY
+  }
 }
 ```
 
 ## 📁 File Structure
+
 ```
 todo-app/
 ├── index.html      # HTML structure and semantic markup
@@ -54,38 +62,42 @@ todo-app/
 ## 🧠 Key Learning Concepts
 
 ### 1. **Class-Based Programming**
+
 The app uses a single `TodoApp` class that contains:
+
 - **Constructor**: Runs when creating a new object
 - **Properties**: Store the app's data and state
 - **Methods**: Functions that perform specific actions
 
 ### 2. **What Happens After a Class?**
+
 ```javascript
 class TodoApp {
-    // 1. CONSTRUCTOR - Sets up the initial state
-    constructor() {
-        this.todos = [];  // PROPERTY: stores data
-    }
-    
-    // 2. METHODS - Functions that do specific tasks
-    addTodo() {
-        // This is a METHOD that adds a new todo
-    }
-    
-    deleteTodo() {
-        // This is a METHOD that deletes a todo
-    }
+  // 1. CONSTRUCTOR - Sets up the initial state
+  constructor() {
+    this.todos = []; // PROPERTY: stores data
+  }
+
+  // 2. METHODS - Functions that do specific tasks
+  addTodo() {
+    // This is a METHOD that adds a new todo
+  }
+
+  deleteTodo() {
+    // This is a METHOD that deletes a todo
+  }
 }
 
 // 3. OBJECT CREATION - Making an actual app from the class
-const myApp = new TodoApp();  // This creates an OBJECT
+const myApp = new TodoApp(); // This creates an OBJECT
 
 // 4. USING THE OBJECT - Calling methods on the object
-myApp.addTodo();     // Calling a method
-myApp.deleteTodo();  // Calling another method
+myApp.addTodo(); // Calling a method
+myApp.deleteTodo(); // Calling another method
 ```
 
 ### 3. **Modern JavaScript Features Used**
+
 - **ES6 Classes**: Object-oriented programming
 - **Arrow Functions**: `() => {}` syntax
 - **Template Literals**: \`string with ${variables}\`
@@ -95,6 +107,7 @@ myApp.deleteTodo();  // Calling another method
 - **Event Listeners**: Handling user interactions
 
 ### 4. **CSS Techniques Demonstrated**
+
 - **CSS Grid & Flexbox**: Modern layout systems
 - **CSS Variables**: Reusable values
 - **Animations & Transitions**: Smooth user interactions
@@ -104,6 +117,7 @@ myApp.deleteTodo();  // Calling another method
 ## 🚀 Features Implemented
 
 ### Core Functionality
+
 - ✅ Add new todos
 - ✅ Mark todos as complete/incomplete
 - ✅ Edit existing todos (double-click text)
@@ -114,6 +128,7 @@ myApp.deleteTodo();  // Calling another method
 - ✅ Persistent storage (saves when you close browser)
 
 ### Advanced Features
+
 - ✅ Real-time task counter
 - ✅ Keyboard shortcuts (Ctrl+Enter)
 - ✅ Input validation
@@ -136,16 +151,19 @@ myApp.deleteTodo();  // Calling another method
 ## 🔍 Study Guide
 
 ### For Beginners:
+
 1. **Start with HTML** (`index.html`): See how elements are structured
 2. **Look at CSS** (`style.css`): See how styling works
 3. **Study JavaScript** (`script.js`): Start with the comments
 
 ### For Intermediate:
+
 1. **Understand the Class**: Look at the `TodoApp` class structure
 2. **Follow the Flow**: See how `init()` → `setupEventListeners()` → `render()`
 3. **Study Methods**: Each method does one specific thing
 
 ### Advanced Study:
+
 1. **Local Storage**: How data persists between sessions
 2. **Event Delegation**: How events bubble up the DOM
 3. **State Management**: How the app tracks and updates data
@@ -153,18 +171,19 @@ myApp.deleteTodo();  // Calling another method
 ## 🛠️ Code Analysis Tools
 
 Open the browser console (F12) and try these commands:
+
 ```javascript
 // Get app statistics
-todoApp.getStatistics()
+todoApp.getStatistics();
 
 // Export your todos
-todoApp.exportTodos()
+todoApp.exportTodos();
 
 // See all todos
-todoApp.todos
+todoApp.todos;
 
 // Check current filter
-todoApp.currentFilter
+todoApp.currentFilter;
 ```
 
 ## 🎯 Learning Progression
@@ -187,6 +206,7 @@ todoApp.currentFilter
 ## 📚 Next Steps
 
 After studying this project:
+
 1. **Modify it**: Add new features like due dates, categories
 2. **Rebuild it**: Try creating it from scratch
 3. **Enhance it**: Add animations, themes, or sharing features
@@ -203,4 +223,4 @@ After studying this project:
 
 **Happy Coding! 🚀**
 
-*This app demonstrates industry-standard practices and modern JavaScript patterns that you'll use in professional web development.*
+_This app demonstrates industry-standard practices and modern JavaScript patterns that you'll use in professional web development._
